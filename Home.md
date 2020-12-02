@@ -6,3 +6,7 @@ Our project is to develop an e-commerce website for ordering cake online. Our bu
 
 **1- Class diagram**
 
+![image](https://user-images.githubusercontent.com/73998680/100832533-1529e680-348e-11eb-909e-1c0f517d677f.png)
+
+2- **Use case diagram**
+
