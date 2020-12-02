@@ -17,3 +17,5 @@ Our project is to develop an e-commerce website for ordering cake online. Our bu
 ![image](https://user-images.githubusercontent.com/73998680/100833082-33dcad00-348f-11eb-9b01-c6f9f9272c21.png)
 
 **4- ER diagram**
+
+![image](https://user-images.githubusercontent.com/73998680/100833281-a3529c80-348f-11eb-88d7-c7754c72b1e7.png)
