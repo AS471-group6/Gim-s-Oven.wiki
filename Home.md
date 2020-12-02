@@ -10,3 +10,6 @@ Our project is to develop an e-commerce website for ordering cake online. Our bu
 
 2- **Use case diagram**
 
+![image](https://user-images.githubusercontent.com/73998680/100832884-bfa20980-348e-11eb-9dbf-cc2e199002a6.png)
+
+3- **Sequence diagram**
